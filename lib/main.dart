@@ -1,11 +1,14 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:new_app/core/networking/dio_helper.dart';
 import 'package:new_app/core/routing/router_generation_config.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await EasyLocalization.ensureInitialized();
+    DioHelper.initializeDio();
+
   
   runApp(
     EasyLocalization(
