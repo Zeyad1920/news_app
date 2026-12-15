@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
+import 'package:new_app/core/routing/app_routes.dart';
 import 'package:new_app/feature/home/models/top_headline_model.dart';
 import 'package:new_app/feature/home/services/home_screen_services.dart';
 import 'package:new_app/feature/home/widgets/appbar_widget.dart';
@@ -108,6 +110,10 @@ class _HomeScreenState extends State<HomeScreen> {
                 return ListView.builder(itemBuilder: (context, index) {
                     if (index == 0) {
                       return TopHeadlineItmWidget(
+                        onTap: () {
+                          GoRouter.of(context).push(AppRoutes.newsDetailScreen,extra: top);
+
+                        },
                         title: top.title ?? '',
                         imageUrl: top.urlToImage ?? '',
                         date: _formatDate(top.publishedAt),
@@ -117,6 +123,11 @@ class _HomeScreenState extends State<HomeScreen> {
 
                     final article = rest[index - 1];
                     return ArticleItmWidget(
+                       onTap: () {
+                                    GoRouter.of(context).push(AppRoutes.newsDetailScreen,extra: article);
+
+                        
+                      },
                       title: article.title ?? '',
                       imageUrl: article.urlToImage ?? '',
                       date: _formatDate(article.publishedAt),

@@ -1,6 +1,7 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:new_app/core/constants/constants.dart';
 import 'package:new_app/core/networking/dio_helper.dart';
 import 'package:new_app/core/routing/router_generation_config.dart';
 
@@ -15,7 +16,7 @@ void main() async {
       supportedLocales: [Locale('en'), Locale('ar')],
       path: 'assets/translations', // <-- change the path of the translation files 
       fallbackLocale: const Locale('en'),
-      startLocale: const Locale('en'),
+      startLocale:  Locale(Constants.lang),
       
 
       child: MyApp()

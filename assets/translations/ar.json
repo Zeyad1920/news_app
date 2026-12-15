@@ -6,7 +6,10 @@
     "entertainment": "ترفيه",
     "search_result": "نتائج البحث",
     "cancel": "إلغاء",
-    "general": "عام"
+    "general": "عام",
+    "search": "بحث",
+    "retry": "إعادة المحاولة",
+    "no articles": "لا يوجد مقالات"
 
 
 }

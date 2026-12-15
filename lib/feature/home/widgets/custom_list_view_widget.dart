@@ -9,7 +9,7 @@ class CustomListViewWidget extends StatelessWidget {
     required this.onSelected,
     required this.selectedIndex,
     this.categories = const [
-      'travel',
+      'general',
       'business',
       'entertainment',
       'technology',

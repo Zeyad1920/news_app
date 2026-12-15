@@ -6,7 +6,10 @@
     "entertainment": "Entertainment",
     "search_result": "Search Results",
     "cancel": "Cancel",
-    "general": "General"
+    "general": "General",
+    "search": "Search",
+    "retry": "Retry",
+    "no articles" :"No articles"
 
 
 }
